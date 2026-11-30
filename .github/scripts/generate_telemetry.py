@@ -92,8 +92,8 @@ def main() -> None:
 
     lang_svg = "\n".join(lang_rows)
 
-    # Top 4 public non-profile repos for Systems Status
-    featured = [r for r in repos if r.get("name", "").lower() != USERNAME.lower()][:3]
+    # Top 4 public non-profile repos for Systems Status (auto-updates from GitHub API)
+    featured = [r for r in repos if r.get("name", "").lower() != USERNAME.lower()][:4]
     sys_rows = []
     sys_y = 122
     for idx, r in enumerate(featured):
@@ -109,17 +109,17 @@ def main() -> None:
     <text x="878" y="{y + 2}" class="mono-font" font-size="12.5" font-weight="600" fill="#E2E8F0">{name}</text>
     <text x="1138" y="{y + 2}" text-anchor="end" class="mono-font" font-size="11" fill="#00F0FF">{lang}</text>"""
         )
-    # Add Karyvex (Private AI Core) as 4th slot
-    y4 = sys_y + len(featured) * 42
-    sys_rows.append(
-        f"""
+    if len(featured) < 4:
+        y4 = sys_y + len(featured) * 42
+        sys_rows.append(
+            f"""
     <rect x="846" y="{y4 - 18}" width="306" height="32" rx="7" fill="#0B1120" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
     <circle cx="864" cy="{y4 - 2}" r="3.5" fill="#8B5CF6">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="878" y="{y4 + 2}" class="mono-font" font-size="12.5" font-weight="600" fill="#E2E8F0">Karyvex</text>
-    <text x="1138" y="{y4 + 2}" text-anchor="end" class="mono-font" font-size="11" fill="#C4B5FD">PRIVATE CORE</text>"""
-    )
+    <text x="878" y="{y4 + 2}" class="mono-font" font-size="12.5" font-weight="600" fill="#E2E8F0">Stealth R&amp;D</text>
+    <text x="1138" y="{y4 + 2}" text-anchor="end" class="mono-font" font-size="11" fill="#C4B5FD">WORKING ON</text>"""
+        )
     sys_svg = "\n".join(sys_rows)
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" fill="none">

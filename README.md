@@ -72,12 +72,12 @@ identity:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Karyvex <sub><code>[PRIVATE CORE]</code></sub></h3>
-      <p>Personal AI operating layer built around persistent memory, semantic retrieval, tool orchestration, and local LLM intelligence.</p>
+      <h3>🧠 Stealth R&amp;D <sub><code>[WORKING ON]</code></sub></h3>
+      <p>Currently engineering local-first AI memory systems, autonomous tool orchestration, and next-gen developer workflows in stealth.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-00F0FF?style=flat-square&logo=python&logoColor=0B1120" alt="Python"/>
-        <img src="https://img.shields.io/badge/Ollama%20%2B%20RAG-8B5CF6?style=flat-square" alt="Ollama + RAG"/>
-        <img src="https://img.shields.io/badge/Agents-10B981?style=flat-square" alt="Agents"/>
+        <img src="https://img.shields.io/badge/Local%20AI-00F0FF?style=flat-square" alt="Local AI"/>
+        <img src="https://img.shields.io/badge/RAG%20%26%20Memory-8B5CF6?style=flat-square" alt="RAG & Memory"/>
+        <img src="https://img.shields.io/badge/In%20Progress-10B981?style=flat-square" alt="In Progress"/>
       </p>
     </td>
   </tr>
