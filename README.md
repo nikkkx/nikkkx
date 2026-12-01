@@ -28,7 +28,6 @@ I work on local-first AI systems, voice tools, and practical software for deskto
 | **LUMI** | Local-first companion architecture, privacy boundaries, and Linux/Android components | [Source and project status](https://github.com/nikkkx/LUMI) |
 | **VoxType** | Local voice-to-text typing application; current commands and install paths use the WhisperFlow name | [Source and setup](https://github.com/nikkkx/voxtype) |
 | **BlueWave Studio** | Browser-based Bluetooth audio controls and platform-specific equalizer integrations | [Source and support notes](https://github.com/nikkkx/bluewave-studio) |
-| **Karyvex** | See the repository for project scope and current documentation | [Source](https://github.com/nikkkx/Karyvex) |
 
 ## Areas of interest
 
