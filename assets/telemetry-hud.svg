@@ -22,7 +22,7 @@
     ◈ LIVE TELEMETRY HUD
   </text>
   <text x="1164" y="42" text-anchor="end" class="mono-font" font-size="11.5" fill="#64748B">
-    SYNCED: 2026-11-30 16:47 UTC
+    SYNCED: 2026-12-01 13:12 UTC
   </text>
   <line x1="36" y1="58" x2="1164" y2="58" stroke="#1E293B" stroke-width="1"/>
 
@@ -45,7 +45,7 @@
 
   <rect x="232" y="200" width="180" height="82" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
   <text x="248" y="226" class="mono-font" font-size="11" fill="#64748B">LAST PUSH</text>
-  <text x="248" y="260" class="mono-font" font-size="17" font-weight="700" fill="#E2E8F0">2026-11-30</text>
+  <text x="248" y="260" class="mono-font" font-size="17" font-weight="700" fill="#E2E8F0">2026-12-01</text>
 
   <!-- Vertical Dividers -->
   <line x1="434" y1="78" x2="434" y2="290" stroke="#1E293B" stroke-width="1"/>
@@ -57,38 +57,38 @@
   </text>
   
     <text x="456" y="118" class="mono-font" font-size="12.5" fill="#E2E8F0">TypeScript</text>
-    <text x="796" y="118" text-anchor="end" class="mono-font" font-size="12" fill="#8B5CF6">61.5%</text>
+    <text x="796" y="118" text-anchor="end" class="mono-font" font-size="12" fill="#8B5CF6">58.4%</text>
     <rect x="456" y="125" width="340" height="7" rx="3.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
-    <rect x="456" y="125" width="209.2" height="7" rx="3.5" fill="#8B5CF6" fill-opacity="0.9">
-      <animate attributeName="width" from="0" to="209.2" dur="1.2s" fill="freeze"/>
+    <rect x="456" y="125" width="198.5" height="7" rx="3.5" fill="#8B5CF6" fill-opacity="0.9">
+      <animate attributeName="width" from="0" to="198.5" dur="1.2s" fill="freeze"/>
     </rect>
 
     <text x="456" y="154" class="mono-font" font-size="12.5" fill="#E2E8F0">Python</text>
-    <text x="796" y="154" text-anchor="end" class="mono-font" font-size="12" fill="#00F0FF">23.4%</text>
+    <text x="796" y="154" text-anchor="end" class="mono-font" font-size="12" fill="#00F0FF">24.4%</text>
     <rect x="456" y="161" width="340" height="7" rx="3.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
-    <rect x="456" y="161" width="79.7" height="7" rx="3.5" fill="#00F0FF" fill-opacity="0.9">
-      <animate attributeName="width" from="0" to="79.7" dur="1.2s" fill="freeze"/>
+    <rect x="456" y="161" width="83.0" height="7" rx="3.5" fill="#00F0FF" fill-opacity="0.9">
+      <animate attributeName="width" from="0" to="83.0" dur="1.2s" fill="freeze"/>
     </rect>
 
     <text x="456" y="190" class="mono-font" font-size="12.5" fill="#E2E8F0">JavaScript</text>
-    <text x="796" y="190" text-anchor="end" class="mono-font" font-size="12" fill="#F59E0B">7.9%</text>
+    <text x="796" y="190" text-anchor="end" class="mono-font" font-size="12" fill="#F59E0B">9.0%</text>
     <rect x="456" y="197" width="340" height="7" rx="3.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
-    <rect x="456" y="197" width="26.7" height="7" rx="3.5" fill="#F59E0B" fill-opacity="0.9">
-      <animate attributeName="width" from="0" to="26.7" dur="1.2s" fill="freeze"/>
+    <rect x="456" y="197" width="30.7" height="7" rx="3.5" fill="#F59E0B" fill-opacity="0.9">
+      <animate attributeName="width" from="0" to="30.7" dur="1.2s" fill="freeze"/>
     </rect>
 
     <text x="456" y="226" class="mono-font" font-size="12.5" fill="#E2E8F0">CSS</text>
-    <text x="796" y="226" text-anchor="end" class="mono-font" font-size="12" fill="#6366F1">2.9%</text>
+    <text x="796" y="226" text-anchor="end" class="mono-font" font-size="12" fill="#6366F1">3.5%</text>
     <rect x="456" y="233" width="340" height="7" rx="3.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
-    <rect x="456" y="233" width="9.8" height="7" rx="3.5" fill="#6366F1" fill-opacity="0.9">
-      <animate attributeName="width" from="0" to="9.8" dur="1.2s" fill="freeze"/>
+    <rect x="456" y="233" width="12.0" height="7" rx="3.5" fill="#6366F1" fill-opacity="0.9">
+      <animate attributeName="width" from="0" to="12.0" dur="1.2s" fill="freeze"/>
     </rect>
 
     <text x="456" y="262" class="mono-font" font-size="12.5" fill="#E2E8F0">HTML</text>
-    <text x="796" y="262" text-anchor="end" class="mono-font" font-size="12" fill="#F97316">2.5%</text>
+    <text x="796" y="262" text-anchor="end" class="mono-font" font-size="12" fill="#F97316">3.0%</text>
     <rect x="456" y="269" width="340" height="7" rx="3.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
-    <rect x="456" y="269" width="8.6" height="7" rx="3.5" fill="#F97316" fill-opacity="0.9">
-      <animate attributeName="width" from="0" to="8.6" dur="1.2s" fill="freeze"/>
+    <rect x="456" y="269" width="10.2" height="7" rx="3.5" fill="#F97316" fill-opacity="0.9">
+      <animate attributeName="width" from="0" to="10.2" dur="1.2s" fill="freeze"/>
     </rect>
 
   <!-- Right Panel: Active Systems -->
